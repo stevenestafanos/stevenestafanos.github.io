@@ -64,3 +64,6 @@ html:has(.top){scroll-padding-top:110px}
 
 /* slightly larger small print (feedback: text too small) */
 .eyebrow,.card-tag{font-size:.72rem}
+
+/* stave divider, every page */
+.staff{display:block;width:100%;height:24px;margin:56px 0;color:var(--mute);opacity:.4}
