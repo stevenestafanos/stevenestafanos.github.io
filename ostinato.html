@@ -134,6 +134,7 @@ figcaption,.cap{font:300 .78rem/1.5 var(--body);color:var(--mute);margin-top:10p
 .refs a{color:var(--ink)}
 #where{font-size:.85rem;color:var(--ink)}
 .apt{max-width:34rem}
+@media (min-width:761px){.coda{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto 1fr;column-gap:2.5rem;align-items:start}.coda .apt{grid-area:1/1/3/2;margin:.3rem 0 0}.coda .c1{grid-area:1/2}.coda .c2{grid-area:2/2}.coda .c1>p:first-child{margin-top:0}.coda .quote{margin:2rem 0}}
 @media (max-width:760px){.opener{grid-template-columns:1fr;gap:28px}.opener .cov{order:2;max-width:320px;margin-top:0}.pair,.trio{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.beat,#plan .bay{transition:none}}
 </style>
@@ -326,7 +327,8 @@ figcaption,.cap{font:300 .78rem/1.5 var(--body);color:var(--mute);margin-top:10p
     </div>
 
     <h2>Coda: A Room That Can Change</h2>
-    <div class="col">
+    <div class="coda">
+    <div class="col c1">
     <p>In 2015, Beverley Thorne returned to Case Study House No. 26 for the first time since 1963.</p>
     <blockquote class="quote">&ldquo;Why are all the walls still in the same place? Nothing has changed here!&rdquo;</blockquote>
     <p>A room can change without a wall being moved. In my mother&rsquo;s family apartment in Port Said, Egypt, bedrooms moved, a dining room became a bedroom, and a closet made a new passage. Doors were shut and concealed by furniture, one behind a piano, to alter the flow of traffic. The walls stayed where they were.</p>
@@ -338,9 +340,10 @@ figcaption,.cap{font:300 .78rem/1.5 var(--body);color:var(--mute);margin-top:10p
       <figcaption>Family apartment, Port Said, Egypt, since demolished. Sketched by hand from my mother&rsquo;s recollection and my own childhood memory; not measured. Refined with Claude (AI).</figcaption>
     </figure>
 
-    <div class="col">
+    <div class="col c2">
     <p>I began with architecture as frozen music.</p>
     <p class="quote">What if architecture could be just as fluid as music?</p>
+    </div>
     </div>
 
     <h2>Sources</h2>
