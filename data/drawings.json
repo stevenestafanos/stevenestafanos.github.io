@@ -164,9 +164,9 @@
    "software": "Revit",
    "units": "metric",
    "file": "drawings/design-treehouse.pdf",
-   "blurb": "Site plan, group plan, four floor plans, two elevations and three sections of a four-building lake cottage in Muskoka, ON, with a table of room areas. Each drawing has a scale bar.",
+   "blurb": "Site plan, cluster plan, four floor plans, two elevations and three sections of a four-building lake cottage in Muskoka, ON, with a table of room areas. Each drawing has a scale bar.",
    "sheetNames": [
-    "A-1 Site Plan, Group Plan and Room Areas",
+    "A-1 Site Plan, Cluster Plan and Room Areas",
     "A-2 Floor Plans",
     "A-3 South and East Elevations",
     "A-4 Sections"
