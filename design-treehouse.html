@@ -28,7 +28,7 @@ go();addEventListener("load",function(){go();if(back)[80,300,800,1600,3000].forE
 addEventListener("pageshow",function(e){if(!e.persisted)go();});
 function save(){try{sessionStorage.setItem(K,String(window.scrollY));}catch(x){}}
 addEventListener("scroll",function(){clearTimeout(st);st=setTimeout(save,120);},{passive:true});addEventListener("pagehide",save);})();</script>
-<link rel="stylesheet" href="css/style.css"><script src="js/protect.js"></script><script src="js/brand.js" defer></script>
+<link rel="stylesheet" href="css/style.css"><script src="js/protect.js"></script><script src="js/brand.js" defer></script><script src="js/contact.js" defer></script>
 <link rel="stylesheet" href="css/home.css"><link rel="stylesheet" href="css/design.css">
 
 <style>.u32 .fig img{aspect-ratio:3/2;object-fit:cover}.u43 .fig img{aspect-ratio:4/3;object-fit:cover}.us .fig img{aspect-ratio:4/3;object-fit:contain;background:var(--panel)}.trio{display:flex;gap:24px;align-items:flex-start}.trio .fig{flex:var(--r) 1 0;min-width:0;margin:0}.trio .fig img{width:100%;height:auto;display:block}@media (max-width:700px){.trio{flex-direction:column}}</style>
@@ -101,6 +101,6 @@ addEventListener("scroll",function(){clearTimeout(st);st=setTimeout(save,120);},
     <div class="gal u43" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,18rem),1fr))"><figure class="fig"><button type="button" data-full="media/design/th/material-siding-vertical.jpg" aria-label="Enlarge: Sample of grey vertical fibre-cement siding with a wood-grain texture"><img src="media/design/th/material-siding-vertical.jpg" alt="Sample of grey vertical fibre-cement siding with a wood-grain texture" loading="lazy"></button><figcaption>Fibre-cement vertical siding.</figcaption></figure><figure class="fig"><button type="button" data-full="media/design/th/material-soffit.jpg" aria-label="Enlarge: Corner of a cedar plank soffit with a dark metal edge"><img src="media/design/th/material-soffit.jpg" alt="Corner of a cedar plank soffit with a dark metal edge" loading="lazy"></button><figcaption>Cedar soffit sample, photographed at Private Residence, Ottawa, ON. Cedar plank is proposed for the exterior soffits.</figcaption></figure></div>
 
   </main>
-  <footer class="foot"><span>Steven Estafanos, Ottawa</span><span><a href="mailto:[removed]">[removed]</a> &middot; <a href="tel:[removed]">[removed]</a></span><span class="credit">&copy; 2026 Steven Estafanos. All work shown is by Steven Estafanos unless credited or noted otherwise.</span></footer>
+  <footer class="foot"><span>Steven Estafanos, Ottawa</span><span><button type="button" class="reveal" data-reveal="email">Show email</button> &middot; <button type="button" class="reveal" data-reveal="phone">Show phone number</button></span><span class="credit">&copy; 2026 Steven Estafanos. All work shown is by Steven Estafanos unless credited or noted otherwise.</span></footer>
 </div>
 <script src="js/lightbox.js"></script>

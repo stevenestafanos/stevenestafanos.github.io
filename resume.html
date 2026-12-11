@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script data-goatcounter="https://sestafanos.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,500;6..12,600&display=swap">
-<link rel="stylesheet" href="css/style.css"><script src="js/brand.js" defer></script>
+<link rel="stylesheet" href="css/style.css"><script src="js/brand.js" defer></script><script src="js/contact.js" defer></script><script src="js/resume.js" defer></script>
 <link rel="stylesheet" href="css/home.css">
 <style>
 .proj{max-width:52rem;margin:0 auto;padding:48px 0 40px}
@@ -68,14 +68,14 @@
     <p class="lede">AutoCAD and Revit, residential documentation, Ottawa.</p>
 <svg class="staff" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1"><line x1="0" y1="4" x2="1000" y2="4"/><line x1="0" y1="12" x2="1000" y2="12"/><line x1="0" y1="20" x2="1000" y2="20"/><line x1="0" y1="28" x2="1000" y2="28"/><line x1="0" y1="36" x2="1000" y2="36"/></g></svg>
     <div class="acts">
-      <a class="btn" id="dlPdf" href="media/resume/Steven_Estafanos_Resume.pdf" download="Steven_Estafanos_Resume.pdf" data-name="Steven_Estafanos_Resume.pdf">Download PDF</a>
+      <button type="button" class="btn" data-resume>Download PDF</button>
     </div>
     <p class="status" id="st" role="status" aria-live="polite"></p>
 
     <article class="cv" aria-label="Résumé">
       <section class="sec">
         <h2>Contact</h2>
-        <p>Ottawa, ON &middot; <a href="tel:[removed]">[removed]</a> &middot; <a href="mailto:[removed]">[removed]</a> &middot; <a href="https://www.linkedin.com/in/steven-estafanos-83703835/" target="_blank" rel="noopener">LinkedIn</a></p>
+        <p>Ottawa, ON &middot; <span class="c-item"><button type="button" class="reveal" data-reveal="phone" data-dashed>Show phone number</button> &middot; </span><span class="c-item"><button type="button" class="reveal" data-reveal="email">Show email</button> &middot; </span><a href="https://www.linkedin.com/in/steven-estafanos-83703835/" target="_blank" rel="noopener">LinkedIn</a><span class="print-only"> &middot; Phone and email: stevenestafanos.github.io/resume.html</span></p>
       </section>
 
       <section class="sec">
@@ -153,33 +153,7 @@
       <p class="refs">References available upon request.</p>
     </article>
   </main>
-  <footer class="foot"><span>Steven Estafanos, Ottawa</span><span><a href="mailto:[removed]">[removed]</a> &middot; <a href="tel:[removed]">[removed]</a></span><span class="credit">&copy; 2026 Steven Estafanos. All work shown is by Steven Estafanos unless credited or noted otherwise.</span></footer>
+  <footer class="foot"><span>Steven Estafanos, Ottawa</span><span><button type="button" class="reveal" data-reveal="email">Show email</button> &middot; <button type="button" class="reveal" data-reveal="phone">Show phone number</button></span><span class="credit">&copy; 2026 Steven Estafanos. All work shown is by Steven Estafanos unless credited or noted otherwise.</span></footer>
 </div>
-<script>
-(function(){
-  var st=document.getElementById('st'),dl=null,busy=false;
-  function say(t){st.textContent=t||'';}
-  try{
-    if(window.claude&&claude.use){claude.use('downloads').then(function(m){dl=m||null;}).catch(function(){dl=null;});}
-  }catch(e){dl=null;}
-  function fail(err){
-    var c=err&&err.code;
-    if(c==='declined'){say('');}
-    else if(c==='rate_limited'){say('A save prompt is already open. Answer it, then try again.');}
-    else{say('The download did not start from here. Try again, or reload the page.');}
-  }
-  function done(res){say(res&&res.status==='saved'?'Saved.':'');}
-  var pdf=document.getElementById('dlPdf');
-  pdf.addEventListener('click',function(e){
-    if(!dl)return; /* no capability here: the plain link opens or downloads the file */
-    e.preventDefault();
-    if(busy)return; busy=true; say('Preparing the file…');
-    fetch(pdf.getAttribute('href')).then(function(r){
-      if(!r.ok)throw new Error('http '+r.status);
-      return r.blob();
-    }).then(function(b){return dl.save({filename:pdf.dataset.name,data:b});}).then(done,fail).then(function(){busy=false;});
-  });
-})();
-</script>
 </body>
 </html>

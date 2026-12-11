@@ -28,7 +28,7 @@ go();addEventListener("load",function(){go();if(back)[80,300,800,1600,3000].forE
 addEventListener("pageshow",function(e){if(!e.persisted)go();});
 function save(){try{sessionStorage.setItem(K,String(window.scrollY));}catch(x){}}
 addEventListener("scroll",function(){clearTimeout(st);st=setTimeout(save,120);},{passive:true});addEventListener("pagehide",save);})();</script>
-<link rel="stylesheet" href="css/style.css"><script src="js/protect.js"></script><script src="js/brand.js" defer></script>
+<link rel="stylesheet" href="css/style.css"><script src="js/protect.js"></script><script src="js/brand.js" defer></script><script src="js/contact.js" defer></script>
 <link rel="stylesheet" href="css/home.css"><link rel="stylesheet" href="css/design.css">
 
 <style>.u32 .fig img{aspect-ratio:3/2;object-fit:cover}.us .fig img{object-fit:contain;background:var(--panel)}</style>
@@ -100,6 +100,6 @@ addEventListener("scroll",function(){clearTimeout(st);st=setTimeout(save,120);},
       <li>Warming Huts. <a href="https://www.warminghuts.com" rel="noopener" target="_blank">&ldquo;Warming Huts: An Art + Architecture Competition on Ice.&rdquo;</a> The Forks, Winnipeg. Accessed October 24, 2026.<span class="n">The competition the class brief was based on.</span></li>
     </ul>
   </main>
-  <footer class="foot"><span>Steven Estafanos, Ottawa</span><span><a href="mailto:[removed]">[removed]</a> &middot; <a href="tel:[removed]">[removed]</a></span><span class="credit">&copy; 2026 Steven Estafanos. All work shown is by Steven Estafanos unless credited or noted otherwise.</span></footer>
+  <footer class="foot"><span>Steven Estafanos, Ottawa</span><span><button type="button" class="reveal" data-reveal="email">Show email</button> &middot; <button type="button" class="reveal" data-reveal="phone">Show phone number</button></span><span class="credit">&copy; 2026 Steven Estafanos. All work shown is by Steven Estafanos unless credited or noted otherwise.</span></footer>
 </div>
 <script src="js/rows.js"></script><script src="js/lightbox.js"></script>

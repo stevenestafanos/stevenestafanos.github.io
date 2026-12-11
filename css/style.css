@@ -74,3 +74,11 @@ html:has(.top){scroll-padding-top:110px}
 .staff line:nth-child(5){animation-delay:.48s}
 @keyframes stave-draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.staff line{animation:none}}
+
+/* tap-to-show phone and email */
+button.reveal{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;background:none;border:0;padding:.5em 0;margin:-.5em 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px;-webkit-appearance:none;appearance:none}
+a.revealed{color:inherit}
+.print-only{display:none}
+@media print{button.reveal,.c-item:has(button.reveal),.foot span:has(>button.reveal+button.reveal){display:none}p:has(button.reveal) .print-only{display:inline}}
+
+button.btn{cursor:pointer;-webkit-appearance:none;appearance:none;background:none;color:var(--ink)}
