@@ -15,7 +15,8 @@
   "caption": "Library of Parliament, Ottawa, ON",
   "date": "Sep 2015",
   "alt": "Looking straight up into the Library of Parliament dome: a ribbed grey-brown vault with a circular yellow-and-white glazed oculus at its centre and a gilded lantern hanging off to one side",
-  "row": "top"
+  "row": "top",
+  "note": "Dark ribs cross the shaded dome and lead the eye to the lantern, its brightest point."
  },
  {
   "src": "media/photography/02-parliament.jpg",
@@ -24,7 +25,8 @@
   "caption": "Peace Tower, Centre Block, Parliament of Canada, Ottawa, ON",
   "date": "Sep 2015",
   "alt": "Looking up at a stained-glass window and the carved stone vault of the Peace Tower interior, Centre Block",
-  "row": "top"
+  "row": "top",
+  "note": "Two lights meet at the columns: daylight from the window, and a lamp just out of view."
  },
  {
   "src": "media/photography/16-west-block.jpg",
@@ -32,7 +34,8 @@
   "h": 2560,
   "caption": "West Block, Parliament Hill, Ottawa, ON",
   "date": "Aug 2026",
-  "alt": "Glazed timber-and-steel atrium roof over a walkway between stone walls"
+  "alt": "Glazed timber-and-steel atrium roof over a walkway between stone walls",
+  "note": "New steel grows like trees between old stone walls, echoing the old idea that Gothic itself began in the forest."
  },
  {
   "src": "media/photography/40-west-block-dusk.jpg",
@@ -40,7 +43,8 @@
   "h": 1920,
   "caption": "West Block, Parliament Hill, Ottawa, ON",
   "date": "Nov 2026",
-  "alt": "Floodlit stone Gothic Revival block with a tall slate-roofed tower and a smaller gabled tower, seen across wet paving and lawn at dusk under a grey sky"
+  "alt": "Floodlit stone Gothic Revival block with a tall slate-roofed tower and a smaller gabled tower, seen across wet paving and lawn at dusk under a grey sky",
+  "note": "Stepping out of the visitor centre: uplighting picks out the towers, warm against a flat, overcast sky."
  },
  {
   "src": "media/photography/04-brick.jpg",
@@ -56,7 +60,8 @@
   "h": 1440,
   "caption": "Bank of Canada, Sparks Street, Ottawa, ON",
   "date": "Mar 2015",
-  "alt": "Looking up at a patinated copper-green frame with a glass curtain wall reflecting white clouds"
+  "alt": "Looking up at a patinated copper-green frame with a glass curtain wall reflecting white clouds",
+  "note": "A straight, even colonnade recalls the neoclassical language long tied to banks and wealth."
  },
  {
   "src": "media/photography/31-national-gallery.jpg",
@@ -64,7 +69,8 @@
   "h": 1707,
   "caption": "National Gallery of Canada, Ottawa, ON",
   "date": "Apr 2015",
-  "alt": "Glass pyramid roof of a gallery against a deep blue sky with white clouds"
+  "alt": "Glass pyramid roof of a gallery against a deep blue sky with white clouds",
+  "note": "Glass triangles repeat as the volumes step upward."
  },
  {
   "src": "media/photography/06-turret.jpg",
@@ -109,7 +115,8 @@
   "caption": "Canadian Museum of History, Gatineau, QC",
   "date": "Apr 2015",
   "alt": "Black-and-white view along a curved stone colonnade of bottle-shaped columns that flare to a narrow waist, with a glass curtain wall reflecting the ground between them",
-  "row": "museum"
+  "row": "museum",
+  "note": "The colonnade varies in thickness and depth, rippling organically through the building."
  },
  {
   "src": "media/photography/30-door-montreal.jpg",
@@ -225,7 +232,8 @@
   "h": 1440,
   "caption": "Train Station, Ottawa, ON",
   "date": "Oct 2015",
-  "alt": "Wide station concourse under a black steel truss roof, with a circular ticket rotunda on axis and a polished concrete floor"
+  "alt": "Wide station concourse under a black steel truss roof, with a circular ticket rotunda on axis and a polished concrete floor",
+  "note": "The station reads as a machine. Heavy concrete carries a light steel roof, and concrete side forms guide passengers from the glass front to the glass rear."
  },
  {
   "src": "media/photography/33-ramp-ring.jpg",
@@ -233,7 +241,8 @@
   "h": 1440,
   "caption": "Train Station, Ottawa, ON",
   "date": "Oct 2015",
-  "alt": "A concrete ramp wall curling into a tight ring, with a timber rail and warm under-lighting below a steel truss roof"
+  "alt": "A concrete ramp wall curling into a tight ring, with a timber rail and warm under-lighting below a steel truss roof",
+  "note": "The ramp is a circle built down into the ground. It leads to a tunnel that takes passengers to the platforms farther from the station."
  },
  {
   "src": "media/photography/22-ramp-fins.jpg",

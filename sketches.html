@@ -36,17 +36,23 @@ addEventListener("scroll",function(){clearTimeout(st);st=setTimeout(save,120);},
 .crumb:hover{color:var(--ink)}
 .proj h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:300;line-height:1;margin:1.4rem 0 1.2rem}
 .proj .lede{font:500 1.35rem/1.4 var(--display);max-width:36ch;margin:0 0 3rem;color:var(--ink)}
-.gal{--h:440px;display:flex;flex-wrap:wrap;gap:10px}
-.gal::after{content:"";flex-grow:9999}
-.gal figure{margin:0;position:relative;overflow:hidden;background:var(--panel);cursor:zoom-in;flex-basis:calc(var(--ar)*var(--h));flex-grow:calc(var(--ar)*100);min-width:0}
-.gal button{display:block;width:100%;padding:0;margin:0;border:0;background:none;cursor:inherit;font:inherit;color:inherit}
-.gal img{display:block;width:100%;height:auto;aspect-ratio:var(--ar);object-fit:cover;transition:opacity .3s}
-.gal figure:hover img{opacity:.92}
-.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font:400 .62rem/1.3 var(--body);letter-spacing:.14em;text-transform:uppercase;color:#f3f1ec;background:linear-gradient(to top,rgba(10,10,9,.62),rgba(10,10,9,0));pointer-events:none}
-@media (max-width:700px){.gal{--h:190px;gap:8px}}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:52px 36px}
+.work{margin:0;min-width:0}
+.pics{display:flex;align-items:flex-end;justify-content:center;gap:10px;height:clamp(300px,36vw,460px)}
+.gal button{padding:0;margin:0;border:0;background:none;cursor:zoom-in;min-width:0;display:flex;align-items:flex-end;justify-content:center;height:100%}
+.gal img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;transition:opacity .3s}
+.gal button:hover img{opacity:.9}
+.gal .draw{flex:0 1 auto}
+.gal .draw img{box-sizing:border-box;background:#fff;padding:12px}
+.gal .ref{flex:0 0 24%}
+.gal .ref img{max-height:45%}
+.work figcaption{margin-top:14px;border-top:1px solid var(--rule);padding-top:10px}
+.work figcaption strong{display:block;font:400 .66rem/1.4 var(--body);letter-spacing:.14em;text-transform:uppercase}
+.work figcaption span{display:block;margin-top:5px;color:var(--mute);font-size:.86rem;line-height:1.5}
+@media (max-width:700px){.gal{grid-template-columns:minmax(0,1fr);gap:40px}.pics{height:auto}.gal button{height:auto}.gal .draw{flex:1 1 0}.gal .draw img{padding:8px;max-height:none}.gal .ref{flex:0 0 26%}.gal .ref img{max-height:none}}
 .lb{position:fixed;inset:0;z-index:50;background:rgba(14,14,13,.96);display:none;flex-direction:column;align-items:center;justify-content:center;padding:max(20px,env(safe-area-inset-top)) 16px max(20px,env(safe-area-inset-bottom))}
 .lb.open{display:flex}
-.lb img{max-width:100%;max-height:calc(100% - 3.4rem);width:auto;height:auto;object-fit:contain;display:block}
+.lb img{box-sizing:border-box;background:#fff;padding:10px;max-width:100%;max-height:calc(100% - 3.4rem);width:auto;height:auto;object-fit:contain;display:block}
 .lb .cap{color:#d9d6cf;font:400 .72rem/1.4 var(--body);letter-spacing:.16em;text-transform:uppercase;margin-top:14px;min-height:1.4em;text-align:center}
 .lb button{position:absolute;background:none;border:0;color:#d9d6cf;font:300 2.2rem/1 var(--display);cursor:pointer;padding:14px 18px}
 .lb button:hover{color:#fff}
@@ -63,18 +69,18 @@ addEventListener("scroll",function(){clearTimeout(st);st=setTimeout(save,120);},
     <a class="crumb" href="index.html">&larr; Home</a>
     <p class="eyebrow" style="margin-top:28px">Pencil, ink and colour</p>
     <h1>Sketches</h1>
-    <p class="lede">Interiors, a porch, a glass tower and a cathedral, drawn from life, with one imagined hillside.</p>
+    <p class="lede">Interiors, a porch, a glass tower and a cathedral, drawn from life, with one imagined hillside. Where there is a photo of the subject, it sits beside the drawing.</p>
 <svg class="staff" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1"><line x1="0" y1="4" x2="1000" y2="4"/><line x1="0" y1="12" x2="1000" y2="12"/><line x1="0" y1="20" x2="1000" y2="20"/><line x1="0" y1="28" x2="1000" y2="28"/><line x1="0" y1="36" x2="1000" y2="36"/></g></svg>
     <div class="gal" id="gal" aria-label="Sketch gallery"></div>
-    <p class="note">Select a drawing to view it larger. Images are web copies.</p>
+    <p class="note">Select a drawing or photo to view it larger. Images are web copies.</p>
   </main>
   <footer class="foot"><span>Steven Estafanos, Ottawa</span><span><button type="button" class="reveal" data-reveal="email">Show email</button> &middot; <button type="button" class="reveal" data-reveal="phone">Show phone number</button></span><span class="credit">&copy; 2026 Steven Estafanos. All work shown is by Steven Estafanos unless credited or noted otherwise.</span></footer>
 </div>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Sketch viewer">
   <span class="count" id="lbc"></span>
   <button class="x" id="lbx" aria-label="Close">&times;</button>
-  <button class="p" id="lbp" aria-label="Previous drawing">&lsaquo;</button>
-  <button class="n" id="lbn" aria-label="Next drawing">&rsaquo;</button>
+  <button class="p" id="lbp" aria-label="Previous image">&lsaquo;</button>
+  <button class="n" id="lbn" aria-label="Next image">&rsaquo;</button>
   <img id="lbi" alt="">
   <div class="cap" id="lbt"></div>
 </div>
@@ -92,15 +98,19 @@ addEventListener("scroll",function(){clearTimeout(st);st=setTimeout(save,120);},
   var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});
   lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));});
   fetch('data/sketches.json').then(function(r){return r.json();}).then(function(d){
-    items=d;
-    d.forEach(function(it,i){
-      var f=document.createElement('figure');f.style.setProperty('--ar',(it.w/it.h).toFixed(4));
-      var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','View drawing '+(i+1)+(it.caption?': '+it.caption:''));
-      var im=document.createElement('img');im.src=it.src.replace('.jpg','-t.jpg');im.alt=it.alt;im.width=it.w;im.height=it.h;im.loading=i<4?'eager':'lazy';im.decoding='async';
-      b.appendChild(im);f.appendChild(b);
-      if(it.caption){var c=document.createElement('figcaption');c.textContent=it.caption;f.appendChild(c);}
-      b.addEventListener('click',function(){open(i,b);});
-      gal.appendChild(f);
+    function add(parent,cls,entry,thumb,label){
+      var i=items.push(entry)-1,b=document.createElement('button'),im=document.createElement('img');
+      b.type='button';b.className=cls;b.setAttribute('aria-label',label);
+      im.src=thumb;im.alt=entry.alt;im.loading=i<4?'eager':'lazy';im.decoding='async';
+      b.appendChild(im);b.addEventListener('click',function(){open(i,b);});parent.appendChild(b);
+    }
+    d.forEach(function(it){
+      var f=document.createElement('figure'),p=document.createElement('div'),c=document.createElement('figcaption'),t=document.createElement('strong'),n=document.createElement('span');
+      f.className='work';p.className='pics';
+      add(p,'draw',{src:it.src,alt:it.alt,caption:it.caption},it.src.replace('.jpg','-t.jpg'),'View drawing: '+it.alt);
+      if(it.ref)add(p,'ref',{src:it.ref.src,alt:it.ref.alt,caption:'Photo taken on site'},it.ref.src,'View photo taken on site');
+      t.textContent=it.caption;n.textContent=it.detail+(it.ref?' Photo taken on site.':'');
+      c.appendChild(t);c.appendChild(n);f.appendChild(p);f.appendChild(c);gal.appendChild(f);
     });
   }).catch(function(){gal.textContent='The drawing list needs this folder served over http.';});
 })();

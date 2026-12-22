@@ -1,44 +1,74 @@
 [
  {
-  "src": "media/sketches/10-backyard.jpg",
-  "w": 1604,
-  "h": 2162,
+  "src": "media/sketches/10-backyard.jpg?v=2",
+  "w": 1580,
+  "h": 2128,
   "caption": "Private Residence, Ottawa, ON",
-  "alt": "Pencil drawing of a covered porch with a stepped entry and hipped roof"
+  "alt": "Pencil drawing of a covered porch with a stepped entry and hipped roof",
+  "detail": "Backyard and steps designed by Steven Estafanos; house by others. Pencil, from life.",
+  "ref": {
+   "src": "media/sketches/ref-10-backyard.jpg",
+   "w": 600,
+   "h": 800,
+   "alt": "Photo of the porch and backyard steps the drawing was made from"
+  }
  },
  {
-  "src": "media/sketches/20-hallway.jpg",
-  "w": 2028,
-  "h": 2079,
+  "src": "media/sketches/12-stair-hall.jpg?v=2",
+  "w": 1599,
+  "h": 2154,
   "caption": "Private Residence, Ottawa, ON",
-  "alt": "Pencil drawing of an upper hallway with a rocking chair, floor lamp and stair guard"
+  "alt": "Pencil drawing of a tall stair hall with deep shadow and a T-shaped wall sconce lighting the landing",
+  "detail": "Stair hall. Cerno Sedo sconce by Nick Sheridan, chosen by Estafanos and intentionally installed upside down. Pencil, from life.",
+  "ref": {
+   "src": "media/sketches/ref-12-stair-hall.jpg",
+   "w": 607,
+   "h": 1070,
+   "alt": "Photo of the wall sconce in the stair hall"
+  }
  },
  {
-  "src": "media/sketches/18-cathedral.jpg",
+  "src": "media/sketches/01-50-george.jpg?v=2",
+  "w": 2065,
+  "h": 2042,
+  "caption": "90 George Street, Ottawa, ON",
+  "alt": "Pencil drawing of a glass tower with stacked balconies, seen from above",
+  "detail": "Béïque Legault Thuot Architectes, 2009. Pencil, from life.",
+  "ref": {
+   "src": "media/sketches/ref-01-50-george.jpg",
+   "w": 800,
+   "h": 1067,
+   "alt": "Photo of the glass tower the drawing was made from"
+  }
+ },
+ {
+  "src": "media/sketches/18-cathedral.jpg?v=2",
   "w": 1861,
   "h": 1803,
   "caption": "Notre-Dame Cathedral Basilica, Ottawa, ON",
-  "alt": "Ink drawing of a Gothic cathedral tower rising behind the nave roof"
+  "alt": "Ink drawing of a Gothic cathedral tower rising behind the nave roof",
+  "detail": "Gothic Revival, 1841–85. Ink, from life.",
+  "ref": {
+   "src": "media/sketches/ref-18-cathedral.jpg",
+   "w": 800,
+   "h": 1069,
+   "alt": "Photo of the cathedral tower the drawing was made from"
+  }
  },
  {
-  "src": "media/sketches/01-50-george.jpg",
-  "w": 2115,
-  "h": 2092,
-  "caption": "90 George Street, Ottawa, ON",
-  "alt": "Pencil drawing of a glass tower with stacked balconies, seen from above"
+  "src": "media/sketches/20-hallway.jpg?v=2",
+  "w": 1996,
+  "h": 2047,
+  "caption": "Private Residence, Ottawa, ON",
+  "alt": "Pencil drawing of an upper hallway with a rocking chair, floor lamp and stair guard",
+  "detail": "Pencil, from life."
  },
  {
-  "src": "media/sketches/19-hillside.jpg",
-  "w": 2178,
-  "h": 1598,
+  "src": "media/sketches/19-hillside.jpg?v=2",
+  "w": 2136,
+  "h": 1528,
   "caption": "Imagined hillside structure",
-  "alt": "Coloured pencil drawing of a concrete box cantilevered out from a grassy slope"
- },
- {
-  "src": "media/sketches/12-stair-hall.jpg",
-  "w": 1611,
-  "h": 2162,
-  "caption": "Stair hall with wall sconce",
-  "alt": "Pencil drawing of a tall stair hall with deep shadow and a T-shaped wall sconce lighting the landing"
+  "alt": "Coloured pencil drawing of a concrete box cantilevered out from a grassy slope",
+  "detail": "Coloured pencil, imagined."
  }
 ]

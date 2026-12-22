@@ -38,6 +38,7 @@ addEventListener("scroll",function(){clearTimeout(st);st=setTimeout(save,120);},
 .proj .lede{font:500 1.35rem/1.4 var(--display);max-width:36ch;margin:0 0 3rem;color:var(--ink)}
 .gal{display:flex;flex-direction:column;gap:10px}
 .gal .row{display:flex;gap:10px}
+.lb .cap .obs{display:block;margin:8px auto 0;max-width:68ch;font:italic 400 1.1rem/1.4 var(--display);letter-spacing:0;text-transform:none}
 .gal figure{margin:0;position:relative;overflow:hidden;background:var(--panel);cursor:zoom-in;flex:var(--ar) 1 0;min-width:0}
 .gal button{display:block;width:100%;padding:0;margin:0;border:0;background:none;cursor:inherit;font:inherit;color:inherit}
 .gal img{display:block;width:100%;height:auto;aspect-ratio:var(--ar);object-fit:cover;transition:opacity .3s}
@@ -99,7 +100,7 @@ addEventListener("scroll",function(){clearTimeout(st);st=setTimeout(save,120);},
     var it=items[cur];g=pidx(cur);
     var pairing=!!g&&!solo;lb.classList.toggle('pairing',pairing);lb.classList.toggle('single',!!g&&solo);
     if(pairing){pairEl.innerHTML='';g.forEach(function(k){var f=document.createElement('figure'),im=document.createElement('img'),c=document.createElement('figcaption');im.src=items[k].src;im.alt=items[k].alt;c.textContent=(items[k].caption||'')+(items[k].date?' \u00b7 '+items[k].date:'');f.style.flex=(items[k].w/items[k].h).toFixed(4)+' 1 0';f.appendChild(im);f.appendChild(c);f.addEventListener('click',function(e){e.stopPropagation();solo=true;show(k,0,true);});pairEl.appendChild(f);});fitPair(g);img.removeAttribute('src');cap.textContent='';cnt.textContent=(g[0]+1)+'\u2013'+(g[g.length-1]+1)+' / '+n;}
-    else{img.style.width='';img.style.height='';img.src=it.src;img.alt=it.alt;cap.textContent=(it.caption||'')+(it.date?' \u00b7 '+it.date:'');cnt.textContent=(cur+1)+' / '+n;}
+    else{img.style.width='';img.style.height='';img.src=it.src;img.alt=it.alt;cap.textContent=(it.caption||'')+(it.date?' \u00b7 '+it.date:'');if(it.note){var o=document.createElement('span');o.className='obs';o.textContent=it.note;cap.appendChild(o);}cnt.textContent=(cur+1)+' / '+n;}
   }
   function step(d){var g=pidx(cur);if(g&&!solo){show(d>0?g[g.length-1]+1:g[0]-1,d);}else if(g&&solo){solo=false;var k=cur;var nx=d>0?k+1:k-1;if(!g||nx<g[0]||nx>g[g.length-1]){show(nx,d);}else{solo=true;show(nx,0,true);}}else{show(cur+d,d);}}
   bothBtn.onclick=function(e){e.stopPropagation();solo=false;show(cur,0);};
