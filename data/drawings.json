@@ -163,13 +163,28 @@
    "course": "Design Studio, Winter 2024",
    "software": "Revit",
    "units": "metric",
-   "file": "drawings/design-treehouse.pdf",
-   "blurb": "Site plan, cluster plan, four floor plans, two elevations and three sections of a four-building lake cottage in Muskoka, ON, with a table of room areas. Each drawing has a scale bar.",
+   "file": "drawings/design-treehouse.pdf?v=3",
+   "blurb": "Site plan, cluster plan, four floor plans and three sections of a four-building lake cottage in Muskoka, ON, with a table of room areas. Each sheet has scale bars.",
    "sheetNames": [
     "A-1 Site Plan, Cluster Plan and Room Areas",
     "A-2 Floor Plans",
-    "A-3 South and East Elevations",
-    "A-4 Sections"
+    "A-3 Sections"
+   ]
+  },
+  {
+   "id": "dsn-th-sun",
+   "title": "The Treehouse: Sun Studies and Diagrams",
+   "course": "Design Studio, Winter 2024",
+   "software": "Blender",
+   "units": "metric",
+   "measure": false,
+   "file": "drawings/design-treehouse-sun-studies.pdf",
+   "blurb": "Sun and shade in plan without and with the skylights, the glass in the deck roof, and the noon sun in section with the summer air path.",
+   "sheetNames": [
+    "Sun in plan",
+    "Glass in the deck roof",
+    "Sun in plan, with skylights",
+    "Noon sun in section"
    ]
   }
  ]
