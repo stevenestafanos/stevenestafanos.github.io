@@ -158,12 +158,27 @@
    ]
   },
   {
+   "id": "dsn-th-orig",
+   "title": "Muskoka Cottage: The Treehouse (original design)",
+   "course": "Design Studio, Winter 2024",
+   "software": "Revit",
+   "units": "metric",
+   "file": "drawings/design-treehouse-original.pdf",
+   "blurb": "The original design: site plan, cluster plan, four floor plans, two elevations and three sections of a four-building lake cottage in Muskoka, ON, with a table of room areas. Each drawing has a scale bar.",
+   "sheetNames": [
+    "A-1 Site Plan, Cluster Plan and Room Areas",
+    "A-2 Floor Plans",
+    "A-3 South and East Elevations",
+    "A-4 Sections"
+   ]
+  },
+  {
    "id": "dsn-th",
    "title": "Muskoka Cottage: The Treehouse",
    "course": "Design Studio, Winter 2024",
    "software": "Revit",
    "units": "metric",
-   "file": "drawings/design-treehouse.pdf?v=3",
+   "file": "drawings/design-treehouse.pdf?v=4",
    "blurb": "Site plan, cluster plan, four floor plans and three sections of a four-building lake cottage in Muskoka, ON, with a table of room areas. Each sheet has scale bars.",
    "sheetNames": [
     "A-1 Site Plan, Cluster Plan and Room Areas",
@@ -178,7 +193,7 @@
    "software": "Blender",
    "units": "metric",
    "measure": false,
-   "file": "drawings/design-treehouse-sun-studies.pdf",
+   "file": "drawings/design-treehouse-sun-studies.pdf?v=4",
    "blurb": "Sun and shade in plan without and with the skylights, the glass in the deck roof, and the noon sun in section with the summer air path.",
    "sheetNames": [
     "Sun in plan",
